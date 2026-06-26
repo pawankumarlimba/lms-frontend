@@ -68,9 +68,8 @@ change.
 ## Setup
 
 ```bash
-npm install
-cp .env.example .env.local   # point NEXT_PUBLIC_API_BASE_URL at your backend
-npm run dev                   # http://localhost:3000
+npm install  
+npm run dev          
 ```
 
 Build for production: `npm run build && npm start`.
